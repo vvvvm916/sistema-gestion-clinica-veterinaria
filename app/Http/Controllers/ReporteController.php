@@ -2,15 +2,15 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\ReporteGeneracion;
 use App\Models\Cita;
 use App\Models\Comprobante;
 use App\Models\Producto;
+use App\Models\ReporteGeneracion;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Carbon\Carbon;
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Http\Response;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;

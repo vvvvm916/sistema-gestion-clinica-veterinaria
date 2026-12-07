@@ -6,6 +6,10 @@ use Illuminate\Database\Eloquent\Model;
 
 class ReporteGeneracion extends Model
 {
+    protected $table = 'reporte_generaciones';
+
+    public $timestamps = false;
+
     protected $fillable = [
         'user_id',
         'generado_por',

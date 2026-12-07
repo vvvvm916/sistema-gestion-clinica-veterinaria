@@ -309,8 +309,8 @@ class EtapaCuatroFeatureTest extends TestCase
             'user_id' => $usuario->id,
             'generado_por' => 'Admin de prueba',
             'correo_generador' => $usuario->email,
-            'desde' => '2026-12-01',
-            'hasta' => '2026-12-07',
+            'desde' => '2026-12-01 00:00:00',
+            'hasta' => '2026-12-07 00:00:00',
         ]);
 
         $this->get(route('reportes.index'))
